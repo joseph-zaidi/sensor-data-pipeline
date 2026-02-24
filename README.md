@@ -120,13 +120,3 @@ airflow dags trigger etl_csv_pipeline
 * Applying **retry & notification** strategies for reliability.
 
 ---
-
-## 👨‍💻 Author
-
-**Junaid Iqbal**
-📧 [junaidiqbalshah011@gmail.com](mailto:junaidiqbalshah011@gmail.com)
-🔗 [LinkedIn](https://www.linkedin.com/in/junaid-iqbal-4b0037215/)
-
----
-
-⭐ If you found this helpful, give the repo a star and share it with your network!
